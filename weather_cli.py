@@ -2,7 +2,7 @@ import argparse
 import requests
 import sys
 
-API_KEY = "c266dfd0c5ead203d6b1cc14656729ff"
+API_KEY =
 BASE_URL = "http://api.openweathermap.org/data/2.5/weather"
 
 def get_weather(city):
